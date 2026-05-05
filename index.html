@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestracoo – Presentación</title>
+  <link rel="stylesheet" href="estilio.css" />
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-name">Gestra<span>coo</span></div>
+  <div class="hero-subtitle">Control y gestión inteligente para la construcción</div>
+</div>
+
+<div class="slide">
+
+  <div class="sidebar sidebar-photo">
+    <img src="fotodesafío.png" class="sidebar-img" />
+    <div class="slide-number sidebar-number-overlay">01 / Problema</div>
+  </div>
+
+  <div class="content">
+    <div class="eyebrow">El desafío actual</div>
+    <div class="title">¿Cuál es el<br><span>problema</span>?</div>
+    <div class="divider"></div>
+
+    <div class="problem-grid">
+      <div class="problem-item">
+        <div class="problem-icon">✕</div>
+        <div>
+          <h3>Procesos manuales</h3>
+          <p>Tareas repetitivas que consumen tiempo y generan errores humanos constantes.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon">⚡</div>
+        <div>
+          <h3>Falta de visibilidad</h3>
+          <p>Sin datos en tiempo real, las decisiones se toman a ciegas o con retraso.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon">▲</div>
+        <div>
+          <h3>Costos elevados</h3>
+          <p>La ineficiencia operativa dispara los costos y reduce el margen del negocio.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon">◎</div>
+        <div>
+          <h3>Sin trazabilidad</h3>
+          <p>Imposible auditar o rastrear quién hizo qué y en qué momento del proceso.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="slide">
+
+  <div class="sidebar">
+    <div></div>
+    <div></div>
+    <div class="slide-number">02 / En obra</div>
+  </div>
+
+  <div class="content">
+    <div class="eyebrow">Realidad actual</div>
+    <div class="title">Así se ve hoy<br><span>en obra</span></div>
+    <div class="divider"></div>
+
+    <div class="pain-list">
+      <div class="pain-item">
+        <div class="pain-dot"></div>
+        <p>Jefe de obra persiguiendo información por teléfono</p>
+      </div>
+      <div class="pain-item">
+        <div class="pain-dot"></div>
+        <p>Documentos de calidad perdidos o incompletos</p>
+      </div>
+      <div class="pain-item">
+        <div class="pain-dot"></div>
+        <p>Retrabajos por falta de coordinación entre equipos</p>
+      </div>
+      <div class="pain-item">
+        <div class="pain-dot"></div>
+        <p>Reportes que se hacen a mano cada semana</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="slide slide-diagram">
+
+  <div class="diagram-bg">
+    <img src="equipo.png" class="diagram-bg-img" />
+    <div class="diagram-bg-fade"></div>
+  </div>
+
+  <div class="diagram-header">
+    <div class="eyebrow">La solución</div>
+    <div class="title">El programa se conecta <span>una vez</span> — el resto fluye solo</div>
+    <p class="diagram-desc">Gestracoo conecta el programa de obra con subcontratos, materiales y certificados. Los avances se registran en terreno desde la app mobile y toda la data queda disponible en tiempo real.</p>
+  </div>
+
+  <div class="diagram-area">
+    <svg class="diagram-svg" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- Líneas -->
+      <line x1="148" y1="200" x2="268" y2="200" stroke="#DDDDDD" stroke-width="1.5" stroke-dasharray="5,4"/>
+      <line x1="352" y1="168" x2="466" y2="50"  stroke="#DDDDDD" stroke-width="1.5" stroke-dasharray="5,4"/>
+      <line x1="352" y1="186" x2="466" y2="142" stroke="#DDDDDD" stroke-width="1.5" stroke-dasharray="5,4"/>
+      <line x1="352" y1="214" x2="466" y2="258" stroke="#DDDDDD" stroke-width="1.5" stroke-dasharray="5,4"/>
+      <line x1="352" y1="232" x2="466" y2="350" stroke="#DDDDDD" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+      <!-- Puntos animados: PROGRAMA → HUB -->
+      <circle r="5" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M148,200 L268,200" dur="1.8s" repeatCount="indefinite" begin="0s"/>
+      </circle>
+      <circle r="5" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M148,200 L268,200" dur="1.8s" repeatCount="indefinite" begin="0.9s"/>
+      </circle>
+
+      <!-- Puntos animados: HUB → REGISTRO DE AVANCES -->
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,168 L466,50" dur="2s" repeatCount="indefinite" begin="0.2s"/>
+      </circle>
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,168 L466,50" dur="2s" repeatCount="indefinite" begin="1.2s"/>
+      </circle>
+
+      <!-- Puntos animados: HUB → SUBCONTRATOS -->
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,186 L466,142" dur="1.6s" repeatCount="indefinite" begin="0.4s"/>
+      </circle>
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,186 L466,142" dur="1.6s" repeatCount="indefinite" begin="1.2s"/>
+      </circle>
+
+      <!-- Puntos animados: HUB → MATERIALES -->
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,214 L466,258" dur="1.6s" repeatCount="indefinite" begin="0.1s"/>
+      </circle>
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,214 L466,258" dur="1.6s" repeatCount="indefinite" begin="0.9s"/>
+      </circle>
+
+      <!-- Puntos animados: HUB → CERTIFICACIÓN -->
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,232 L466,350" dur="2s" repeatCount="indefinite" begin="0.6s"/>
+      </circle>
+      <circle r="4" fill="#FF6B00" opacity="0.9">
+        <animateMotion path="M352,232 L466,350" dur="2s" repeatCount="indefinite" begin="1.6s"/>
+      </circle>
+
+      <!-- PROGRAMA -->
+      <circle cx="88" cy="200" r="60" fill="#111111"/>
+      <text x="88" y="205" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12" font-weight="800" fill="white" letter-spacing="1">PROGRAMA</text>
+
+      <!-- HUB CENTRAL -->
+      <circle cx="310" cy="200" r="42" fill="#ffffff" stroke="#E8E8E8" stroke-width="1.5"/>
+      <image href="Logos - Gestracoo.png" x="264" y="166" width="92" height="68" preserveAspectRatio="xMidYMid meet"/>
+
+      <!-- REGISTRO DE AVANCES -->
+      <circle cx="510" cy="50" r="42" fill="#FF6B00"/>
+      <text x="510" y="44" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">REGISTRO DE</text>
+      <text x="510" y="59" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">AVANCES</text>
+
+      <!-- SUBCONTRATOS -->
+      <circle cx="510" cy="142" r="42" fill="#FF6B00"/>
+      <text x="510" y="136" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">SUB-</text>
+      <text x="510" y="151" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">CONTRATOS</text>
+
+      <!-- MATERIALES -->
+      <circle cx="510" cy="258" r="42" fill="#FF6B00"/>
+      <text x="510" y="263" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">MATERIALES</text>
+
+      <!-- CERTIFICACIÓN -->
+      <circle cx="510" cy="350" r="42" fill="#FF6B00"/>
+      <text x="510" y="345" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">CERTIFI-</text>
+      <text x="510" y="360" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9" font-weight="800" fill="white" letter-spacing="0.5">CACIÓN</text>
+
+    </svg>
+  </div>
+
+  <div class="slide-number-bottom">03 / Solución</div>
+
+</div>
+
+<div class="slide slide-demo">
+
+  <div class="demo-content">
+    <div class="eyebrow">Plataforma en vivo</div>
+    <div class="title">Veamos cómo<br><span>funciona</span></div>
+    <div class="divider"></div>
+    <p class="demo-desc">A continuación abrimos la plataforma real de Gestracoo.<br>Todo lo que verás está funcionando en producción.</p>
+    <a href="https://grestra-co.vercel.app/" target="_blank" class="demo-btn">
+      Abrir plataforma &rarr;
+    </a>
+  </div>
+
+  <div class="demo-side">
+    <div class="demo-url">
+      <span class="demo-url-dot"></span>
+      <span class="demo-url-dot"></span>
+      <span class="demo-url-dot"></span>
+      <span class="demo-url-text">grestra-co.vercel.app</span>
+    </div>
+    <a href="https://grestra-co.vercel.app/" target="_blank" class="demo-preview">
+      <div class="demo-preview-icon">&#8599;</div>
+      <div class="demo-preview-label">Clic para abrir</div>
+    </a>
+  </div>
+
+</div>
+
+<div class="slide slide-benefits">
+
+  <div class="benefits-header">
+    <div class="eyebrow">Por qué Gestracoo</div>
+    <div class="title">Los <span>beneficios</span></div>
+    <div class="divider"></div>
+  </div>
+
+  <div class="benefits-grid">
+    <div class="benefit-card">
+      <div class="benefit-icon">&#9881;</div>
+      <h3>Automatización de procesos en tiempo real</h3>
+      <p>Elimina tareas manuales y repetitivas. El sistema trabaja por ti.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">&#9650;</div>
+      <h3>KPIs claros para prevenir retrasos</h3>
+      <p>Métricas en tiempo real que alertan antes de que el problema ocurra.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">&#9651;</div>
+      <h3>Alineación del equipo</h3>
+      <p>Todos en obra y oficina trabajan con la misma información actualizada.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">&#9711;</div>
+      <h3>Claridad</h3>
+      <p>Visibilidad total sobre el estado de cada frente, sin llamadas ni correos.</p>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-icon">&#8599;</div>
+      <h3>Productividad y eficiencia</h3>
+      <p>Menos tiempo en reportes, más tiempo en lo que importa: la obra.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="slide slide-roi">
+
+  <div class="roi-left">
+    <div class="eyebrow">Inversión &amp; Retorno</div>
+    <div class="title">¿Cuánto cuesta<br>y <span>cuánto se gana</span>?</div>
+    <div class="divider"></div>
+
+    <div class="roi-price-box">
+      <div class="roi-price-label">Costo Gestracoo</div>
+      <div class="roi-price-value">$300.000 <span>/proyecto/mes</span></div>
+    </div>
+
+    <div class="roi-compare">
+      <div class="roi-compare-item">
+        <div class="roi-compare-tag sin">Sin Gestracoo</div>
+        <div class="roi-compare-num">$589.700</div>
+        <div class="roi-compare-sub">gasto mensual total</div>
+      </div>
+      <div class="roi-arrow">&#8594;</div>
+      <div class="roi-compare-item">
+        <div class="roi-compare-tag con">Con Gestracoo</div>
+        <div class="roi-compare-num">$397.425</div>
+        <div class="roi-compare-sub">gasto mensual total</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="roi-right">
+    <div class="roi-kpi-grid">
+      <div class="roi-kpi">
+        <div class="roi-kpi-value">$192.275</div>
+        <div class="roi-kpi-label">Beneficio neto mensual por proyecto</div>
+      </div>
+      <div class="roi-kpi">
+        <div class="roi-kpi-value">$2.307.300</div>
+        <div class="roi-kpi-label">Beneficio neto anual por proyecto</div>
+      </div>
+      <div class="roi-kpi highlight">
+        <div class="roi-kpi-value">64,1%</div>
+        <div class="roi-kpi-label">ROI mensual</div>
+      </div>
+      <div class="roi-kpi highlight">
+        <div class="roi-kpi-value">0,6 meses</div>
+        <div class="roi-kpi-label">Tiempo de recuperación de inversión</div>
+      </div>
+    </div>
+
+    <div class="roi-footer">
+      Gestracoo se paga solo desde el primer mes — menos horas en el proceso + profesional reemplazado = ahorro real y medible.
+    </div>
+  </div>
+
+</div>
+
+<div class="nav-buttons">
+  <button class="nav-btn" id="btn-up" onclick="navegarSeccion(-1)" title="Anterior">&#8593;</button>
+  <button class="nav-btn" id="btn-down" onclick="navegarSeccion(1)" title="Siguiente">&#8595;</button>
+</div>
+
+<script>
+  const secciones = [
+    document.querySelector('.hero'),
+    ...document.querySelectorAll('.slide')
+  ];
+  let actual = 0;
+
+  function navegarSeccion(dir) {
+    actual = Math.max(0, Math.min(secciones.length - 1, actual + dir));
+    secciones[actual].scrollIntoView({ behavior: 'smooth' });
+    document.getElementById('btn-up').style.opacity = actual === 0 ? '0.3' : '1';
+    document.getElementById('btn-down').style.opacity = actual === secciones.length - 1 ? '0.3' : '1';
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'PageDown') navegarSeccion(1);
+    if (e.key === 'ArrowUp' || e.key === 'PageUp') navegarSeccion(-1);
+  });
+
+  // Animaciones por sección al entrar en viewport
+  const animTargets = document.querySelectorAll(
+    '.hero-name, .hero-subtitle, .eyebrow, .title, .divider, ' +
+    '.problem-item, .pain-item, .benefit-card, ' +
+    '.roi-price-box, .roi-compare, .roi-kpi, .roi-footer, ' +
+    '.demo-content, .demo-side, ' +
+    '.diagram-header, .diagram-area, .sidebar-img'
+  );
+
+  animTargets.forEach(el => el.classList.add('anim-hidden'));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('anim-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  animTargets.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
