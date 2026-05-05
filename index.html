@@ -334,27 +334,70 @@
     if (e.key === 'ArrowUp' || e.key === 'PageUp') navegarSeccion(-1);
   });
 
-  // Animaciones por sección al entrar en viewport
-  const animTargets = document.querySelectorAll(
-    '.hero-name, .hero-subtitle, .eyebrow, .title, .divider, ' +
-    '.problem-item, .pain-item, .benefit-card, ' +
-    '.roi-price-box, .roi-compare, .roi-kpi, .roi-footer, ' +
-    '.demo-content, .demo-side, ' +
-    '.diagram-header, .diagram-area, .sidebar-img'
-  );
+  // Animaciones al hacer scroll
+  const grupos = [
+    { sel: '.hero-name',      anim: 'scaleIn',    delay: 0   },
+    { sel: '.hero-subtitle',  anim: 'fadeUp',     delay: 200 },
+    { sel: '.eyebrow',        anim: 'fadeLeft',   delay: 0   },
+    { sel: '.title',          anim: 'fadeUp',     delay: 100 },
+    { sel: '.divider',        anim: 'expandW',    delay: 200 },
+    { sel: '.sidebar-img',    anim: 'fadeIn',     delay: 0   },
+    { sel: '.problem-item',   anim: 'fadeUp',     delay: 0,  stagger: 120 },
+    { sel: '.pain-item',      anim: 'fadeLeft',   delay: 0,  stagger: 120 },
+    { sel: '.diagram-header', anim: 'fadeUp',     delay: 0   },
+    { sel: '.diagram-area',   anim: 'scaleIn',    delay: 200 },
+    { sel: '.demo-content',   anim: 'fadeLeft',   delay: 0   },
+    { sel: '.demo-side',      anim: 'fadeRight',  delay: 150 },
+    { sel: '.benefit-card',   anim: 'fadeUp',     delay: 0,  stagger: 100 },
+    { sel: '.roi-price-box',  anim: 'fadeLeft',   delay: 0   },
+    { sel: '.roi-compare',    anim: 'fadeLeft',   delay: 150 },
+    { sel: '.roi-kpi',        anim: 'scaleIn',    delay: 0,  stagger: 100 },
+    { sel: '.roi-footer',     anim: 'fadeUp',     delay: 400 },
+  ];
 
-  animTargets.forEach(el => el.classList.add('anim-hidden'));
+  const allEls = new Map();
+
+  grupos.forEach(({ sel, anim, delay, stagger }) => {
+    document.querySelectorAll(sel).forEach((el, i) => {
+      const d = delay + (stagger ? i * stagger : 0);
+      el.style.opacity = '0';
+      el.style.transform = initialTransform(anim);
+      el.style.transition = 'none';
+      allEls.set(el, { anim, delay: d, done: false });
+    });
+  });
+
+  function initialTransform(anim) {
+    if (anim === 'fadeUp')    return 'translateY(30px)';
+    if (anim === 'fadeLeft')  return 'translateX(-30px)';
+    if (anim === 'fadeRight') return 'translateX(30px)';
+    if (anim === 'scaleIn')   return 'scale(0.85)';
+    if (anim === 'expandW')   return 'scaleX(0)';
+    return 'none';
+  }
+
+  function playEl(el, delay) {
+    setTimeout(() => {
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      el.style.opacity    = '1';
+      el.style.transform  = 'none';
+    }, delay);
+  }
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
-        entry.target.classList.add('anim-visible');
-        observer.unobserve(entry.target);
+        const data = allEls.get(entry.target);
+        if (data && !data.done) {
+          data.done = true;
+          playEl(entry.target, data.delay);
+          observer.unobserve(entry.target);
+        }
       }
     });
-  }, { threshold: 0.15 });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
-  animTargets.forEach(el => observer.observe(el));
+  allEls.forEach((_, el) => observer.observe(el));
 </script>
 
 </body>
