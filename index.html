@@ -9,8 +9,19 @@
 <body>
 
 <div class="hero">
-  <div class="hero-name">Gestra<span>coo</span></div>
-  <div class="hero-subtitle">Control y gestión inteligente para la construcción</div>
+  <div class="hero-video-side" id="videoWrapper">
+    <video class="hero-video" id="heroVideo" playsinline controls>
+      <source src="version 1.0 video gestracoo demo (1).mp4" type="video/mp4" />
+    </video>
+    <div class="video-play-btn" id="playBtn" onclick="toggleVideo()">
+      <div class="video-play-icon">&#9654;</div>
+      <div class="video-play-label">Ver demo</div>
+    </div>
+  </div>
+  <div class="hero-text-side">
+    <div class="hero-name">Gestra<span>coo</span></div>
+    <div class="hero-subtitle">Control y gestión inteligente para la construcción</div>
+  </div>
 </div>
 
 <div class="slide">
@@ -191,6 +202,100 @@
 
 </div>
 
+<div class="slide slide-modules">
+
+  <div class="modules-header">
+    <div class="eyebrow">Plataforma completa</div>
+    <div class="title">Seis <span>módulos</span> conectados</div>
+    <div class="divider"></div>
+  </div>
+
+  <div class="modules-grid">
+
+    <div class="module-card">
+      <div class="module-num">01</div>
+      <div class="module-icon">&#9776;</div>
+      <div class="module-name">Cronograma</div>
+      <div class="module-desc">Fuente única de verdad del proyecto. Conecta todas las operaciones y realinea fechas críticas automáticamente ante cualquier cambio.</div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-num">02</div>
+      <div class="module-icon">&#8599;</div>
+      <div class="module-name">Avances</div>
+      <div class="module-desc">Sincronización terreno-oficina en tiempo real. Los equipos registran avances desde la app móvil — sin esperar el reporte semanal.</div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-num">03</div>
+      <div class="module-icon">&#9670;</div>
+      <div class="module-name">Calidad</div>
+      <div class="module-desc">Observaciones registradas directamente en el programa con trazabilidad completa de ítems revisados y resoluciones pendientes.</div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-num">04</div>
+      <div class="module-icon">&#9741;</div>
+      <div class="module-name">Subcontratos</div>
+      <div class="module-desc">Flujo completo: cotización, comparación, negociación, precalificación y firma. Alertas si el cierre se retrasa antes del inicio de faenas.</div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-num">05</div>
+      <div class="module-icon">&#11206;</div>
+      <div class="module-name">Materiales</div>
+      <div class="module-desc">Desde la cuantificación hasta la recepción en obra. Sincronización automática con fechas del cronograma y alertas de demora.</div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-num">06</div>
+      <div class="module-icon">&#10003;</div>
+      <div class="module-name">Recepción Municipal</div>
+      <div class="module-desc">Gestión de certificados, protocolos y ensayos. Documentación trazable y actualizada lista para inspecciones en cualquier momento.</div>
+    </div>
+
+  </div>
+
+  <div class="slide-number-bottom" style="color:#BBBBBB;">04 / Módulos</div>
+
+</div>
+
+<div class="slide slide-mobile">
+
+  <div class="mobile-content">
+    <div class="eyebrow">Terreno sin papel</div>
+    <div class="title">App <span>móvil</span><br>para obra</div>
+    <div class="divider"></div>
+    <p class="mobile-desc">El equipo en terreno registra todo desde su celular — sin papeles, sin mensajes de WhatsApp, sin pérdida de información. Todo queda en el sistema en tiempo real.</p>
+    <div class="mobile-features">
+      <div class="mobile-feature-item">
+        <div class="mobile-feat-dot"></div>
+        <span>Registro de avances por tarea directamente desde obra</span>
+      </div>
+      <div class="mobile-feature-item">
+        <div class="mobile-feat-dot"></div>
+        <span>Observaciones de calidad con ubicación</span>
+      </div>
+      <div class="mobile-feature-item">
+        <div class="mobile-feat-dot"></div>
+        <span>Sin papel, sin formularios manuales, sin retrasos</span>
+      </div>
+      <div class="mobile-feature-item">
+        <div class="mobile-feat-dot"></div>
+        <span>Datos disponibles en oficina al instante</span>
+      </div>
+    </div>
+    <div class="slide-number-bottom" style="margin-top:auto; padding-top:24px;">05 / App Móvil</div>
+  </div>
+
+  <div class="mobile-visual">
+    <img src="celularIA.png" class="mobile-phone-img" />
+    <img src="fotocelularavances.png" class="mobile-phone-img" />
+    <img src="fotocelularcalidad.png" class="mobile-phone-img" />
+  </div>
+
+</div>
+
 <div class="slide slide-demo">
 
   <div class="demo-content">
@@ -201,6 +306,7 @@
     <a href="https://grestra-co.vercel.app/" target="_blank" class="demo-btn">
       Abrir plataforma &rarr;
     </a>
+    <div class="slide-number-bottom" style="margin-top:auto; padding-top:24px;">06 / Demo</div>
   </div>
 
   <div class="demo-side">
@@ -224,6 +330,7 @@
     <div class="eyebrow">Por qué Gestracoo</div>
     <div class="title">Los <span>beneficios</span></div>
     <div class="divider"></div>
+    <div class="slide-number-bottom">07 / Beneficios</div>
   </div>
 
   <div class="benefits-grid">
@@ -251,60 +358,6 @@
       <div class="benefit-icon">&#8599;</div>
       <h3>Productividad y eficiencia</h3>
       <p>Menos tiempo en reportes, más tiempo en lo que importa: la obra.</p>
-    </div>
-  </div>
-
-</div>
-
-<div class="slide slide-roi">
-
-  <div class="roi-left">
-    <div class="eyebrow">Inversión &amp; Retorno</div>
-    <div class="title">¿Cuánto cuesta<br>y <span>cuánto se gana</span>?</div>
-    <div class="divider"></div>
-
-    <div class="roi-price-box">
-      <div class="roi-price-label">Costo Gestracoo</div>
-      <div class="roi-price-value">$300.000 <span>/proyecto/mes</span></div>
-    </div>
-
-    <div class="roi-compare">
-      <div class="roi-compare-item">
-        <div class="roi-compare-tag sin">Sin Gestracoo</div>
-        <div class="roi-compare-num">$589.700</div>
-        <div class="roi-compare-sub">gasto mensual total</div>
-      </div>
-      <div class="roi-arrow">&#8594;</div>
-      <div class="roi-compare-item">
-        <div class="roi-compare-tag con">Con Gestracoo</div>
-        <div class="roi-compare-num">$397.425</div>
-        <div class="roi-compare-sub">gasto mensual total</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="roi-right">
-    <div class="roi-kpi-grid">
-      <div class="roi-kpi">
-        <div class="roi-kpi-value">$192.275</div>
-        <div class="roi-kpi-label">Beneficio neto mensual por proyecto</div>
-      </div>
-      <div class="roi-kpi">
-        <div class="roi-kpi-value">$2.307.300</div>
-        <div class="roi-kpi-label">Beneficio neto anual por proyecto</div>
-      </div>
-      <div class="roi-kpi highlight">
-        <div class="roi-kpi-value">64,1%</div>
-        <div class="roi-kpi-label">ROI mensual</div>
-      </div>
-      <div class="roi-kpi highlight">
-        <div class="roi-kpi-value">0,6 meses</div>
-        <div class="roi-kpi-label">Tiempo de recuperación de inversión</div>
-      </div>
-    </div>
-
-    <div class="roi-footer">
-      Gestracoo se paga solo desde el primer mes — menos horas en el proceso + profesional reemplazado = ahorro real y medible.
     </div>
   </div>
 
@@ -349,10 +402,9 @@
     { sel: '.demo-content',   anim: 'fadeLeft',   delay: 0   },
     { sel: '.demo-side',      anim: 'fadeRight',  delay: 150 },
     { sel: '.benefit-card',   anim: 'fadeUp',     delay: 0,  stagger: 100 },
-    { sel: '.roi-price-box',  anim: 'fadeLeft',   delay: 0   },
-    { sel: '.roi-compare',    anim: 'fadeLeft',   delay: 150 },
-    { sel: '.roi-kpi',        anim: 'scaleIn',    delay: 0,  stagger: 100 },
-    { sel: '.roi-footer',     anim: 'fadeUp',     delay: 400 },
+    { sel: '.module-card',    anim: 'fadeUp',     delay: 0,  stagger: 80  },
+    { sel: '.mobile-content', anim: 'fadeLeft',   delay: 0   },
+    { sel: '.mobile-visual',  anim: 'fadeRight',  delay: 150 },
   ];
 
   const allEls = new Map();
@@ -400,5 +452,29 @@
   allEls.forEach((_, el) => observer.observe(el));
 </script>
 
+<script>
+  function toggleVideo() {
+    const video = document.getElementById('heroVideo');
+    const btn   = document.getElementById('playBtn');
+    if (video.paused) {
+      video.play();
+      btn.style.opacity = '0';
+      btn.style.pointerEvents = 'none';
+    }
+  }
+
+  document.getElementById('heroVideo').addEventListener('click', function() {
+    const btn = document.getElementById('playBtn');
+    if (this.paused) {
+      this.play();
+      btn.style.opacity = '0';
+      btn.style.pointerEvents = 'none';
+    } else {
+      this.pause();
+      btn.style.opacity = '1';
+      btn.style.pointerEvents = 'auto';
+    }
+  });
+</script>
 </body>
 </html>
